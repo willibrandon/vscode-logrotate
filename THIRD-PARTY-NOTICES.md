@@ -80,7 +80,7 @@ NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FO
 OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-## @isaacs/nonrecursive-glob-match@1.0.3
+## @isaacs/nonrecursive-glob-match@1.1.0
 
 # Blue Oak Model License
 
@@ -128,7 +128,7 @@ _**As far as the law allows, this software comes as is, without any warranty or 
 contributor will be liable to anyone for any damages related to this software or this license, under
 any kind of legal claim.**_
 
-## minimatch@11.0.3
+## minimatch@11.0.10
 
 # Blue Oak Model License
 

@@ -28,8 +28,8 @@ const approvedLicenses = new Set([
 const expectedRuntimePackages = new Set([
   "balanced-match@4.0.4",
   "brace-expansion@5.0.12",
-  "@isaacs/nonrecursive-glob-match@1.0.3",
-  "minimatch@11.0.3",
+  "@isaacs/nonrecursive-glob-match@1.1.0",
+  "minimatch@11.0.10",
   "semver@7.8.5",
   "vscode-jsonrpc@10.0.0",
   "vscode-languageclient@11.0.0",

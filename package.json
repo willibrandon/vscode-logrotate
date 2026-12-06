@@ -323,7 +323,7 @@
     "keytar": "npm:@github/keytar@7.10.6",
     "serialize-javascript": "7.1.4",
     "@azure/msal-node": "7.1.1",
-    "minimatch": "11.0.3"
+    "minimatch": "11.0.10"
   },
   "files": [
     "dist/extension.cjs",

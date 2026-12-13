@@ -26,6 +26,8 @@ export function clientOptions(output: vscode.LogOutputChannel): LanguageClientOp
     },
     outputChannel: output,
     markdown: { isTrusted: false },
+    // LanguageClient still requires this setting to receive configuration change notifications.
+    // eslint-disable-next-line @typescript-eslint/no-deprecated
     synchronize: { configurationSection: "logrotate" },
   };
 }

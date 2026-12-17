@@ -26,6 +26,8 @@ export function clientOptions(output: vscode.LogOutputChannel): LanguageClientOp
     },
     outputChannel: output,
     markdown: { isTrusted: false },
+    // The configuration-section synchronization remains required for the legacy client API.
+    // eslint-disable-next-line @typescript-eslint/no-deprecated
     synchronize: { configurationSection: "logrotate" },
   };
 }
